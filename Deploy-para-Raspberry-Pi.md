@@ -1,5 +1,3 @@
-# Deploy para Raspberry Pi
- 
 ## Arquitetura
  
 ```
